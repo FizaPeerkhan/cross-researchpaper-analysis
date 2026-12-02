@@ -1,7 +1,3 @@
-# 📄 Complete `README.md`
-
-Create `README.md` in the **root of your project** (`C:\Users\fizap\mitproj\scientific-literature-intelligence\README.md`) with this content:
-
 ```markdown
 # 🔬 Scientific Literature Intelligence System
 
