@@ -1,4 +1,4 @@
-```markdown
+
 # 🔬 Scientific Literature Intelligence System
 
 **Evidence-Grounded Information Extraction and Cross-Paper Research Gap Analysis**
@@ -446,56 +446,3 @@ MIT License. See `LICENSE` for details.
 - **Fiza Peerkhan** — [GitHub](https://github.com/FizaPeerkhan)
 - Project Repository: https://github.com/FizaPeerkhan/cross-researchpaper-analysis
 ```
-
----
-
-## 📋 How to Save It
-
-### Option 1: Create Manually
-
-```powershell
-cd C:\Users\fizap\mitproj\scientific-literature-intelligence
-notepad README.md
-```
-
-Paste the content above, **Ctrl+S**, close Notepad.
-
-### Option 2: One Command (PowerShell)
-
-Save this block into a file `create_readme.ps1`, then run it — but it's simpler to just create it manually via Notepad.
-
----
-
-## ✅ Verify It Saved
-
-```powershell
-Get-Content README.md | Select-Object -First 5
-```
-
-Should print:
-```
-# 🔬 Scientific Literature Intelligence System
-
-**Evidence-Grounded Information Extraction and Cross-Paper Research Gap Analysis**
-```
-
----
-
-## 🎬 Next Steps
-
-After saving `README.md`:
-
-```powershell
-cd C:\Users\fizap\mitproj\scientific-literature-intelligence
-
-# Create .gitignore first (see earlier message)
-# Then:
-git init
-git branch -M main
-git add .
-git status       # ← verify README.md and .gitignore are listed, venv/ is NOT
-git commit -m "Initial commit: Scientific Literature Intelligence System"
-git remote add origin https://github.com/FizaPeerkhan/cross-researchpaper-analysis.git
-git push -u origin main
-```
-
